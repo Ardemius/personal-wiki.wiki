@@ -1,7 +1,8 @@
-= AsciiDoc Writer's Guide
-Doc Writer <doc.writer@asciidoctor.org>
-v1.0, 2013-08-01
-:toc:
+. <<use-of-a-config-file, Use of a `config` file>>
+. Use of a `config` file
+.. Configuration for GitHub
+.. Configuration of a `ssh-agent` to remember the passphrases of your SSH keys
+. Display the SSH keys fingerprints in the "old" GitHub format
 
 == Use of a `config` file
 
