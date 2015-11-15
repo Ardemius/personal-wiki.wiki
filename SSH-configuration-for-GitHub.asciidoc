@@ -1,3 +1,8 @@
+= AsciiDoc Writer's Guide
+Doc Writer <doc.writer@asciidoctor.org>
+v1.0, 2013-08-01
+:toc:
+
 == Use of a `config` file
 
 To *organize all your different SSH keys*, you can add a `config` file in your `.ssh` folder. +
@@ -27,7 +32,7 @@ Host TRUCMUCHETRALALA
 	IdentityFile ~/.ssh/OTHER_DUMMY/id_rsa
 ----
 
-If the first example, you see that the `Host` is the same as the `Hostname`, which can have some tricky side effects.
+If the first example, you see that the `Host` is the same as the `Hostname`, which can have some tricky side effects. +
 Indeed, If using the *Host entry* `DUMMY_SERVER` (ex: `ssh titi@DUMMY_SERVER`), all the connections to DUMMY_SERVER will use the associated entry, with the `TOTO` user, *even if ANOTHER user is specified* (`titi` in the former example).
 
 To prevent this issue, you can define another value, `TRUCMUCHETRALALA` in the 2nd example, for the Host entry, that uses the expected real hostname (`DUMMY_SERVER` here). +
@@ -63,9 +68,10 @@ To test this new SSH configuration for GitHub, you can use: +
 
 === Configuration of a `ssh-agent` to remember the passphrases of your SSH keys
 
-Because of the use of a `config`, which implies *having your SSH keys stored in subfolders of your .ssh one*, https://help.github.com/articles/keeping-your-ssh-keys-and-application-access-tokens-safe/[the procedure given by GitHub to start the ssh-agent] needs a minor change. +
+Because of the use of a `config`, which implies *having your SSH keys stored in subfolders of your .ssh one*, https://help.github.com/articles/keeping-your-ssh-keys-and-application-access-tokens-safe/[the procedure given by GitHub to start the ssh-agent] needs a minor change.
+
 You still start the agent using: +
-`ssh-agent -s`
+`ssh-agent -s` +
 But, then, *you need to add your SSH keys to the agent* using: +
 `ssh-add ~/.ssh/github/id_rsa`
 
@@ -120,4 +126,3 @@ This is *very convenient to check that you use the same keys between your deskto
 
 For more details, have a look at: +
 http://stackoverflow.com/questions/9607295/how-do-i-find-my-rsa-key-fingerprint
-
