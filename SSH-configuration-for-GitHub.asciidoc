@@ -1,8 +1,7 @@
 . <<use-of-a-config-file, Use of a `config` file>>
-. Use of a `config` file
-.. Configuration for GitHub
-.. Configuration of a `ssh-agent` to remember the passphrases of your SSH keys
-. Display the SSH keys fingerprints in the "old" GitHub format
+.. <<configuration-for-github, Configuration for GitHub>>
+.. <<configuration-of-a-ssh-agent-to-remember-the-passphrases-of-your-ssh-keys, Configuration of a `ssh-agent` to remember the passphrases of your SSH keys>>
+. <<display-the-ssh-keys-fingerprints-in-the-old-github-format, Display the SSH keys fingerprints in the "old" GitHub format>>
 
 == Use of a `config` file
 
