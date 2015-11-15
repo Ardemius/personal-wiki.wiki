@@ -1,17 +1,59 @@
-To organize all your different SSH keys, you can add a `config` file in your `.ssh` folder. +
-This file contains blocks that define each SSH connection to a host (mainly, the host URL and the path to the SSH private key)
+To *organize all your different SSH keys*, you can add a `config` file in your `.ssh` folder. +
+This file contains blocks that define each SSH connection to a host (mainly, the *host URL* and the *path to the SSH private key*)
 
-Here is an example:
+Here are some examples:
 
+.ssh/config - dangerous one
 [source,bash]
-.ssh/config
 ----
-Host TRUCMUCHETRALALA
+Host DUMMY_SERVER
 	User TOTO
 	Hostname DUMMY_SERVER
 	PreferredAuthentications publickey
 	IdentityFile ~/.ssh/DUMMY/id_rsa
 ----
+
+.ssh/config - better one
+[source,bash]
+----
+Host TRUCMUCHETRALALA
+	User TOTO
+	Hostname DUMMY_SERVER
+	PreferredAuthentications publickey
+	IdentityFile ~/.ssh/OTHER_DUMMY/id_rsa
+----
+
+If the first example, you see that the `Host` is the same as the `Hostname`, which can have some tricky side effects.
+Indeed, If using the *Host entry* `DUMMY_SERVER` (ex: `ssh titi@DUMMY_SERVER`), all the connections to DUMMY_SERVER will use the associated entry, with the `TOTO` user, *even if ANOTHER user is specified* (`titi` in the former example).
+
+To prevent this issue, you can define another value, `TRUCMUCHETRALALA` in the 2nd example, for the Host entry, that uses the expected real hostname (`DUMMY_SERVER` here). +
+To use it, you can type: `ssh TRUCMUCHETRALALA`.
+
+This 2nd example allows you to connect to DUMMY_SERVER with another user if needed. +
+To do so, use: `ssh otherUser@DUMMY_SERVER`
+
+== Use for GitHub
+
+Just add the following block to your `config` file:
+
+.ssh/config - GitHub block
+[source,bash]
+----
+Host github.com
+	Hostname github.com
+	PreferredAuthentications publickey
+	IdentityFile ~/.ssh/github/id_rsa
+----
+
+It doesn't define an automic user, but uses the same value for both `Host` and `Hostname`. +
+This will enable you to *keep the SSH clone URLs given by GitHub as is*. +
+Example: `git clone git@github.com:mojavelinux/dzslides.git`
+
+If the Host entry was `githubEntry`, our git clone URL should have been changed to: +
+`git clone git@githubEntry:mojavelinux/dzslides.git`
+
+To test this new SSH configuration for GitHub, you can use: +
+`ssh -T git@github.com`
 
 == Ressources:
 * https://help.github.com/articles/generating-ssh-keys/
