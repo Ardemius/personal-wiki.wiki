@@ -1,5 +1,7 @@
 To *organize all your different SSH keys*, you can add a `config` file in your `.ssh` folder. +
-This file contains blocks that define each SSH connection to a host (mainly, the *host URL* and the *path to the SSH private key*)
+This file contains blocks that define each SSH connection to a host (mainly, the *host URL* and the *path to the SSH private key*).
+
+In Windows, the `.ssh` folder can be found in your user profile (`%userprofile%`)
 
 Here are some examples:
 
