@@ -116,7 +116,7 @@ To have it displayed in the GitHub way (the "old" way), use:
 $ ssh-keygen -E md5 -lf ~/.ssh/id_rsa.pub
 4096 MD5:03:4f:24:b2:1f:3a:22:ec:ce:f1:d8:7e:c4:4d:85:ed ardemius@example (RSA)
 ----
-This is very convenient to check that you use the same keys between your desktop and GitHub.
+This is *very convenient to check that you use the same keys between your desktop and GitHub*.
 
 For more details, have a look at: +
 http://stackoverflow.com/questions/9607295/how-do-i-find-my-rsa-key-fingerprint
