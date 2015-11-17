@@ -9,7 +9,8 @@ For more, check https://discuss.gradle.org/t/is-it-possible-to-use-project-setpr
 
 === Impact on javaPropFile plugin
 
-Because of this, the https://github.com/unsaved/gradle-javaPropFile-plugin[javaPropFile plugin] (lastest version 1.0.0, at the 2015/11/17) isn't able anymore to use its DotDeref behavior. +
+Because of this, the https://github.com/unsaved/gradle-javaPropFile-plugin[javaPropFile plugin] (lastest version 1.0.0, at the 2015/11/17) isn't able anymore to use its DotDeref behavior.
+
 It means that:
 [source,bash]
 ----
@@ -23,6 +24,14 @@ vs.
         # NO!!!! This is NOT working anymore!
         # You will face an error:
         # > Assignment to 'x.a' of value 'eks' failed
+----
+
+The dotDeref behaviour is now only working for ALREADY EXISTING properties, like `compileJava.options.debug`. +
+Using this kind of properties, you can still use the notation:
+[source,bash]
+----
+# only possible use of dotDeref behaviour from Gradle 2.0
+compileJava.options.debug(Boolean) =false
 ----
 
 Here is a possible, simple, workaround using the native Gradle `config` object:
