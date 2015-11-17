@@ -1,6 +1,7 @@
 [CAUTION]
 ====
 Since Gradle 2.0, the *creation of new properties on Project object is not allowed anymore*.
+A workaround is to use https://docs.gradle.org/current/userguide/custom_plugins.html#N16BD6[extension objects].
 
-Check https://discuss.gradle.org/t/is-it-possible-to-use-project-setpropertiy-for-a-property-which-is-not-declared-in-gradle-properties/5261
+For more, check https://discuss.gradle.org/t/is-it-possible-to-use-project-setpropertiy-for-a-property-which-is-not-declared-in-gradle-properties/5261
 ====
