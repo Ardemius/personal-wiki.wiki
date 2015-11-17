@@ -1,0 +1,7 @@
+To add a `config` variable directly in the `git` command line you can use option `-c`:
+
+[source,bash]
+----
+git -c http.sslVerify=false clone https://domain.com/path/to/git
+----
+
