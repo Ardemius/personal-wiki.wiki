@@ -1,4 +1,4 @@
 * https://github.com/Ardemius/personal-wiki/wiki/SSH-configuration-for-GitHub[SSH configuration for GitHub on Windows using a config file]
-* Git tips
+* https://github.com/Ardemius/personal-wiki/wiki/git-tips[Git tips]
 
 
