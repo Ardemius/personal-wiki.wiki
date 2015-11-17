@@ -1,5 +1,6 @@
-[CAUTION]
-====
+. <<use-of-a-config-file, Use of a `config` file>>
+.. <<configuration-for-github, Configuration for GitHub>>
+
 Since Gradle 2.0, the *creation of new properties on Project object is not allowed anymore*.
 A workaround is to use https://docs.gradle.org/current/userguide/custom_plugins.html#N16BD6[extension objects].
 
@@ -37,4 +38,4 @@ def loadProperties(String sourceFileName) {
 ----
 
 For more details, look at https://issues.gradle.org/browse/GRADLE-1419?focusedCommentId=16245&page=com.atlassian.jira.plugin.system.issuetabpanels:comment-tabpanel#comment-16245
-====
+
