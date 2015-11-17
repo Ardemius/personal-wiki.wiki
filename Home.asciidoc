@@ -1,4 +1,6 @@
 * https://github.com/Ardemius/personal-wiki/wiki/SSH-configuration-for-GitHub[SSH configuration for GitHub on Windows using a config file]
 * https://github.com/Ardemius/personal-wiki/wiki/git-tips[Git tips]
+* https://github.com/Ardemius/personal-wiki/wiki/gradle-tips[Gradle tips]
+
 
 
