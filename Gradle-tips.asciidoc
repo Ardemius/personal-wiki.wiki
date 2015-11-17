@@ -1,10 +1,13 @@
-. <<use-of-a-config-file, Use of a `config` file>>
-.. <<configuration-for-github, Configuration for GitHub>>
+. <<creation-of-new-properties-on-project-from-gradle-20, Creation of new properties on Project from Gradle 2.0>>
+.. <<impact-on-javaPropFile-plugin, Impact on javaPropFile plugin>>
 
+== Creation of new properties on Project from Gradle 2.0
 Since Gradle 2.0, the *creation of new properties on Project object is not allowed anymore*.
 A workaround is to use https://docs.gradle.org/current/userguide/custom_plugins.html#N16BD6[extension objects].
 
 For more, check https://discuss.gradle.org/t/is-it-possible-to-use-project-setpropertiy-for-a-property-which-is-not-declared-in-gradle-properties/5261
+
+=== Impact on javaPropFile plugin
 
 Because of this, the https://github.com/unsaved/gradle-javaPropFile-plugin[javaPropFile plugin] (lastest version 1.0.0, at the 2015/11/17) isn't able anymore to use its DotDeref behavior. +
 It means that:
