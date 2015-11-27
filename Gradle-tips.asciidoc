@@ -63,3 +63,30 @@ Extra properties can be added, read and set via the owning object's "ext" proper
 * if *NOT in a task*, meaning directly in the build script, the owning object is the `Project` object
 * if *in a task*, the owning object is the Task itself, accessible using the implicit parameter `"it"` +
 (for the "it" implicit parameter, see http://docs.groovy-lang.org/latest/html/documentation/#implicit-it)
+
+Example:
+
+.build.gradle
+[source,groovy]
+----
+// the OWNING OBJECT of the following extra properties is the Project object, as they are declared in the build script
+ext {
+   springVersion = '3.1.0.RELEASE'
+   emailNotification = 'build@master.org'
+}
+
+task printProperties << {
+   // the next 2 extra properties are owned by the Project object
+   println 'Extra property \'ext.springVersion\' defined outside the task, directly in the build script: ' + springVersion
+   println 'Extra property \'ext.emailNotification\' defined outside the task, directly in the build script: ' + emailNotification
+   println "Does the Project object own the next.innerTaskExtraProperty defined in the build script? ${project.hasProperty('springVersion')}"
+   assert project.hasProperty("springVersion") == true
+   
+   // the next extra property is defined IN the task, its owning object is NOT the Project object, but the task itself, accessible with the "it" parameter
+   ext.innerTaskExtraProperty = 'an extra property declared IN a task, its owning object is NOT the project object'
+   println "Does the Project object own the next.innerTaskExtraProperty defined in the task? ${project.hasProperty('innerTaskExtraProperty')}"
+   assert project.hasProperty("innerTaskExtraProperty") == false
+   println "Does the task own the next.innerTaskExtraProperty defined in it? ${it.hasProperty('innerTaskExtraProperty')}"
+   assert it.hasProperty("innerTaskExtraProperty") == true
+}
+----
