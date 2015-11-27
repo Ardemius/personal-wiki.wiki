@@ -1,5 +1,5 @@
 . <<creation-of-new-properties-on-project-from-gradle-20, Creation of new properties on Project from Gradle 2.0>>
-.. <<impact-on-javaPropFile-plugin, Impact on javaPropFile plugin>>
+.. <<impact-on-javapropfile-plugin, Impact on javaPropFile plugin>>
 
 == Creation of new properties on Project from Gradle 2.0
 Since Gradle 2.0, the *creation of new properties on Project object is not allowed anymore*.
@@ -51,3 +51,14 @@ def loadProperties(String sourceFileName) {
 
 For more details, look at https://issues.gradle.org/browse/GRADLE-1419?focusedCommentId=16245&page=com.atlassian.jira.plugin.system.issuetabpanels:comment-tabpanel#comment-16245
 
+== Extra properties and owning object
+
+As explained in the https://docs.gradle.org/current/userguide//userguide_single.html#sec:extra_properties[user guide]:
+----
+Extra properties can be added, read and set via the owning object's "ext" property.
+----
+*This OWNING object is DIFFERENT depending on where you declare the extra property !*
+
+* if *NOT in a task*, meaning directly in the build script, the owning object is the `Project` object
+* if *in a task*, the owning object is the Task itself, accessible using the implicit parameter `"it"` +
+(for the "it" implicit parameter, see http://docs.groovy-lang.org/latest/html/documentation/#implicit-it)
