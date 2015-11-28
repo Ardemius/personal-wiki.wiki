@@ -1,6 +1,7 @@
-. <<creation-of-new-properties-on-project-from-gradle-20, Creation of new properties on Project from Gradle 2.0>>
-.. <<impact-on-javapropfile-plugin, Impact on javaPropFile plugin>>
-. <<extra-properties-and-owning-object, Extra properties and owning object>>
+= Gradle Tips
+:toc: macro
+
+toc::[]
 
 == Creation of new properties on Project from Gradle 2.0
 Since Gradle 2.0, the *creation of new properties on Project object is not allowed anymore*.
