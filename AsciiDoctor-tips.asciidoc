@@ -1,4 +1,5 @@
-* for *line break in Asciidoc lists*, set the following attribute in the document's header:
+== Line breaks in AsciiDoc lists
+For *line break in AsciiDoc lists*, set the following attribute in the document's header:
 +
 [source,asciidoc]
 ----
@@ -6,4 +7,45 @@
 ----
 +
 You can then use `{lb}` in a list to leave a blank line in a list.
-* another line
+
+== Display table of content in GitHub pages
+To display a table of content in GitHub pages (or in Chrome Live Preview, or, more generally everywhere...), 2 solutions are possible:
+
+* Using `:toc-placement: preamble`
++
+[source,asciidoc]
+----
+= My Document
+:toc:
+:toc-placement: preamble
+
+When using this method, you MUST add a preamble (the current line) to have the table of content displayed
+
+== First section
+Some text.
+
+== Second section
+Some other text.
+----
++
+* Using `:toc-placement!:`
++
+[source,asciidoc]
+----
+= My Document
+:toc:
+:toc-placement!: 
+
+toc::[]
+
+== First section
+Some text.
+
+== Second section
+Some other text.
+----
+
+Check following links for more info on this bug (after all, it should work with only setting the `:toc:` attribute):
+
+* https://github.com/jbake-org/jbake/issues/80#issuecomment-35131093
+* https://github.com/jbake-org/jbake/issues/144#issuecomment-57390764
