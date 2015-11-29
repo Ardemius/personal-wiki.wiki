@@ -69,3 +69,4 @@ Check following links for more info on this bug (after all, it should work with 
 
 * https://github.com/jbake-org/jbake/issues/80#issuecomment-35131093
 * https://github.com/jbake-org/jbake/issues/144#issuecomment-57390764
+* You should also check the http://asciidoctor.org/docs/user-manual/#user-toc[table of content section in the official AsciiDoctor user manual].
