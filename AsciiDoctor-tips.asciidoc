@@ -11,7 +11,7 @@ For *line break in AsciiDoc lists*, set the following attribute in the document'
 ----
 You can then use `{lb}` in a list to leave a blank line in a list.
 
-== Display table of content in GitHub pages
+== Display table of content in GitHub pages, Chrome, etc.
 To display a table of content in GitHub pages (or in Chrome Live Preview, or, more generally everywhere...), 3 solutions are possible:
 
 * Using `:toc-placement: preamble`
@@ -70,3 +70,4 @@ Check following links for more info on this bug (after all, it should work with 
 * https://github.com/jbake-org/jbake/issues/80#issuecomment-35131093
 * https://github.com/jbake-org/jbake/issues/144#issuecomment-57390764
 * You should also check the http://asciidoctor.org/docs/user-manual/#user-toc[table of content section in the official AsciiDoctor user manual].
+* For Chrome (through *Asciidoctor.js Live Preview*), see https://github.com/asciidoctor/asciidoctor-chrome-extension#troubleshooting
