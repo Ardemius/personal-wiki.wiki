@@ -1,7 +1,16 @@
-To add a `config` variable directly in the `git` command line you can use option `-c`:
-
+* To *add a `config` variable directly in the `git` command line* you can use option `-c`:
++
 [source,bash]
 ----
 git -c http.sslVerify=false clone https://domain.com/path/to/git
 ----
-
+* To *effectively update the `PATH` in Git Bash*, you need to update it *twice* (strange, but is working workaround) +
+By example, if updating the `PATH` this way:
++
+[source,bash]
+----
+export PATH=/c/tools/JRuby-1.7.19/bin:$PATH
+----
++
+Then, even if the `echo $PATH` is correct, the new value doesn't seem to be taken into account. +
+To force it, you have to update some other environment variables (is it the 2nd call to the `export` command that solves the issue? I don't know...)
