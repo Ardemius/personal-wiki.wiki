@@ -90,7 +90,7 @@ TIP: As explained in the http://asciidoctor.org/docs/user-manual/#size-rotate-an
 For a complete list of all emoji supported and their options, have a look at: https://github.com/asciidoctor/asciidoctor-chrome-extension/blob/master/app/js/vendor/asciidoctor-emoji-inline-macro.js +
 You will find a reference to http://www.tortue.me/ which gives you the whole list.
 
-== incompatible character encodings: UTF-8 and CP850 error
+== "incompatible character encodings: UTF-8 and CP850" error
 
 This is an AsciiDoctor error which is described here https://github.com/asciidoctor/asciidoctor/issues/308 +
 
