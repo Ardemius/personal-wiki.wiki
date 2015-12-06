@@ -72,6 +72,8 @@ Check following links for more info on this bug (after all, it should work with 
 * You should also check the http://asciidoctor.org/docs/user-manual/#user-toc[table of content section in the official AsciiDoctor user manual].
 * For Chrome (through *Asciidoctor.js Live Preview*), see https://github.com/asciidoctor/asciidoctor-chrome-extension#troubleshooting
 
+You can also have a look at http://asciidoctor.org/news/2014/02/04/github-asciidoctor-0.1.4-upgrade-5-things-to-know/#5-table-of-contents
+
 == Emoji (emoticon, smiley) support in AsciiDoctor Chrome Extension
 
 This support was added in version 1.5.2.120. +
