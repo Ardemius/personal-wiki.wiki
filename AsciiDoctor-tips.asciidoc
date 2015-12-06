@@ -111,3 +111,9 @@ in scripts:
 * `<ruby_install_path>/bin/asciidoctor-safe`
 
 Here is also a Stackoverflow article on *how to change an encoding in Ruby*: http://stackoverflow.com/questions/15120955/ruby-how-to-specify-character-encoding-of-the-file-in-the-command-line-eexi
+
+== DZSlides backend (slides generation)
+
+* You need to give a name to images to have them autoresize: +
+image::images/an_image.jpg[title="a_title"]
+* Apparently, you *need* the `thread_safe` gem when generating the slides to have them work correctly.
