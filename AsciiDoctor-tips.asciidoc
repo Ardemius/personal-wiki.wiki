@@ -92,7 +92,10 @@ You will find a reference to http://www.tortue.me/ which gives you the whole lis
 
 == "incompatible character encodings: UTF-8 and CP850" error
 
-This is an AsciiDoctor error which is described here https://github.com/asciidoctor/asciidoctor/issues/308 +
+This is an AsciiDoctor error which is described here:
+
+* https://github.com/asciidoctor/asciidoctor/issues/308
+* https://github.com/asciidoctor/asciidoctor/pull/310
 
 As explained, this is an encoding issue for which the workaround is to force the encoding of Ruby in the AsciiDoctor script. +
 Just replace 
