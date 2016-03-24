@@ -26,3 +26,12 @@ git clone https://user:p@ssword@github.com/user/repo.git
 git clone https://user:p%40ssword@github.com/user/repo.git
 ----
 The same applies for `http.proxy` and `https.proxy` of `git config`
+* When performing *remote commands* (`clone`, `fetch`, etc.)  on a Git repo *using HTTPS*, you can use a credential helper to tell Git to remember the username / password of the remote system (like GitHub).
+For Windows, this can be done with the following command:
++
+[source,bash]
+----
+# to add the Windows credential helper in the Git global configuration
+git config --global credential.helper wincred
+----
+Your credentials can then be managed through the Windows *Credential Manager* (accessible through the *Control Panel*).
