@@ -123,3 +123,33 @@ Here is also a Stackoverflow article on *how to change an encoding in Ruby*: htt
 image::images/an_image.jpg[title="a_title"]
 ----
 * Apparently, you *need* the `thread_safe` gem when generating the slides to have them work correctly.
+
+== Back quote and single quote side by side
+Having those 2 characters *side by side* can result in some http://asciidoctor.org/docs/user-manual/#curved[*unwanted substitution*]. +
+To avoid those, you can insert an `\{empty\}` http://www.methods.co.nz/asciidoc/chunked/ch31.html[intrinsic attribute] between them.
+
+Example:
+
+* *without* \{empty\}
++
+[source]
+----
+`wljmxclient.jar`'s MANIFEST ClassPath
+----
+renders as: +
++
+`wljmxclient.jar`'s MANIFEST ClassPath +
++
+which is not what was expected, to know having `wljmxclient.jar` formatted as source code.
+* *with* \{empty\}
++
+[source]
+----
+`wljmxclient.jar`{empty}'s MANIFEST ClassPath]
+----
+renders as: +
++
+`wljmxclient.jar`{empty}'s MANIFEST ClassPath +
++
+In this last case, `wljmxclient.jar` is formatted as source code.
+
