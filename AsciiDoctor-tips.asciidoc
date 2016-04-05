@@ -3,6 +3,34 @@
 
 toc::[]
 
+== Back quote and single quote side by side
+Having those 2 characters *side by side* can result in some http://asciidoctor.org/docs/user-manual/#curved[*unwanted substitution*]. +
+To avoid those, you can insert an `\{empty\}` http://www.methods.co.nz/asciidoc/chunked/ch31.html[intrinsic attribute] between them.
+
+Example:
+
+* *without* \{empty\}
++
+[source]
+----
+`wljmxclient.jar`'s MANIFEST ClassPath
+----
+renders as: +
++
+`wljmxclient.jar`'s MANIFEST ClassPath +
++
+which is not what was expected, to know having `wljmxclient.jar` formatted as source code.
+* *with* \{empty\}
++
+[source]
+----
+`wljmxclient.jar`{empty}'s MANIFEST ClassPath]
+----
+renders as: +
++
+`wljmxclient.jar`{empty}'s MANIFEST ClassPath +
++
+In this last case, `wljmxclient.jar` is formatted as source code.
 == Line breaks in AsciiDoc lists
 For *line break in AsciiDoc lists*, set the following attribute in the document's header:
 [source,asciidoc]
@@ -74,6 +102,15 @@ Check following links for more info on this bug (after all, it should work with 
 
 You can also have a look at http://asciidoctor.org/news/2014/02/04/github-asciidoctor-0.1.4-upgrade-5-things-to-know/#5-table-of-contents
 
+== DZSlides backend (slides generation)
+
+* You need to give a name to images to have them autoresize: +
+[source,asciidoc]
+----
+image::images/an_image.jpg[title="a_title"]
+----
+* Apparently, you *need* the `thread_safe` gem when generating the slides to have them work correctly.
+
 == Emoji (emoticon, smiley) support in AsciiDoctor Chrome Extension
 
 This support was added in version 1.5.2.120. +
@@ -115,41 +152,4 @@ in scripts:
 
 Here is also a Stackoverflow article on *how to change an encoding in Ruby*: http://stackoverflow.com/questions/15120955/ruby-how-to-specify-character-encoding-of-the-file-in-the-command-line-eexi
 
-== DZSlides backend (slides generation)
-
-* You need to give a name to images to have them autoresize: +
-[source,asciidoc]
-----
-image::images/an_image.jpg[title="a_title"]
-----
-* Apparently, you *need* the `thread_safe` gem when generating the slides to have them work correctly.
-
-== Back quote and single quote side by side
-Having those 2 characters *side by side* can result in some http://asciidoctor.org/docs/user-manual/#curved[*unwanted substitution*]. +
-To avoid those, you can insert an `\{empty\}` http://www.methods.co.nz/asciidoc/chunked/ch31.html[intrinsic attribute] between them.
-
-Example:
-
-* *without* \{empty\}
-+
-[source]
-----
-`wljmxclient.jar`'s MANIFEST ClassPath
-----
-renders as: +
-+
-`wljmxclient.jar`'s MANIFEST ClassPath +
-+
-which is not what was expected, to know having `wljmxclient.jar` formatted as source code.
-* *with* \{empty\}
-+
-[source]
-----
-`wljmxclient.jar`{empty}'s MANIFEST ClassPath]
-----
-renders as: +
-+
-`wljmxclient.jar`{empty}'s MANIFEST ClassPath +
-+
-In this last case, `wljmxclient.jar` is formatted as source code.
 
