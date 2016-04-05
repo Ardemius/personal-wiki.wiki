@@ -31,13 +31,6 @@ renders as: +
 `wljmxclient.jar`{empty}'s MANIFEST ClassPath +
 +
 In this last case, `wljmxclient.jar` is formatted as source code.
-== Line breaks in AsciiDoc lists
-For *line break in AsciiDoc lists*, set the following attribute in the document's header:
-[source,asciidoc]
-----
-:lb: pass:[<br> +]
-----
-You can then use `{lb}` in a list to leave a blank line in a list.
 
 == Display table of content in GitHub pages, Chrome, etc.
 To display a table of content in GitHub pages (or in AsciiDoctor Chrome Extension, or, more generally everywhere...), 3 solutions are possible:
@@ -152,4 +145,10 @@ in scripts:
 
 Here is also a Stackoverflow article on *how to change an encoding in Ruby*: http://stackoverflow.com/questions/15120955/ruby-how-to-specify-character-encoding-of-the-file-in-the-command-line-eexi
 
-
+== Line breaks in AsciiDoc lists
+For *line break in AsciiDoc lists*, set the following attribute in the document's header:
+[source,asciidoc]
+----
+:lb: pass:[<br> +]
+----
+You can then use `{lb}` in a list to leave a blank line in a list.
