@@ -15,8 +15,8 @@ export PATH=/c/tools/JRuby-1.7.19/bin:$PATH
 Then, even if the `echo $PATH` is correct, the new value doesn't seem to be taken into account. +
 To force it, you have to update some other environment variables (is it the 2nd call to the `export` command that solves the issue? I don't know...)
 * When using a login and password in the URL for, by example, a `git clone`, *be careful with special characters!* +
-Some of them, as the `@` are not supported and must be replaced by their equivalent in another encoding. +
-Example: `@` can be replaced by its hexadecimal equivalent `%40`, which gives: 
+Some of them, as the `@` are not supported and must be replaced by their equivalent in https://en.wikipedia.org/wiki/Percent-encoding[percent encoding]. +
+Example: `@` can be replaced by its equivalent `%40`, which gives: 
 +
 [source,bash]
 ----
