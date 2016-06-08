@@ -152,3 +152,13 @@ For *line break in AsciiDoc lists*, set the following attribute in the document'
 :lb: pass:[<br> +]
 ----
 You can then use `{lb}` in a list to leave a blank line in a list.
+
+== AsciiDoc support in Sublime Text 3
+
+. First, you have to download to download the zip containing all the source files from the https://github.com/SublimeText/AsciiDoc[GitHub repo of the AsciiDoc plugin for Sublime Text].
+. Then, you have to extract all its content in the `<Sublime Text 3 install dir>/Data/Packages/AsciiDoc` folder
+
+[WARNING]
+====
+Syntax highlighting works best with *Sunburst* or *Twilight* theme. For other themes, you may have to customize them.
+====
