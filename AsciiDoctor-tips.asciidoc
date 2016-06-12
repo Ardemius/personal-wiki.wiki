@@ -3,6 +3,11 @@
 
 toc::[]
 
+[TIP]
+====
+Have a look at the https://github.com/asciidoctor/asciidoctor.org[*source* of the AsciiDoctor manual] when you need some examples on a precise AsciiDoctor syntax.
+====
+
 == AsciiDoc support in Sublime Text 3
 
 . First, you have to download to download the zip containing all the source files from the https://github.com/SublimeText/AsciiDoc[GitHub repo of the AsciiDoc plugin for Sublime Text].
