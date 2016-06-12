@@ -3,6 +3,16 @@
 
 toc::[]
 
+== AsciiDoc support in Sublime Text 3
+
+. First, you have to download to download the zip containing all the source files from the https://github.com/SublimeText/AsciiDoc[GitHub repo of the AsciiDoc plugin for Sublime Text].
+. Then, you have to extract all its content in the `<Sublime Text 3 install dir>/Data/Packages/AsciiDoc` folder
+
+[WARNING]
+====
+Syntax highlighting works best with *Sunburst* or *Twilight* theme. For other themes, you may have to customize them.
+====
+
 == Back quote and single quote side by side
 Having those 2 characters *side by side* can result in some http://asciidoctor.org/docs/user-manual/#curved[*unwanted substitution*]. +
 To avoid those, you can insert an `\{empty\}` http://www.methods.co.nz/asciidoc/chunked/ch31.html[intrinsic attribute] between them.
@@ -153,12 +163,20 @@ For *line break in AsciiDoc lists*, set the following attribute in the document'
 ----
 You can then use `{lb}` in a list to leave a blank line in a list.
 
-== AsciiDoc support in Sublime Text 3
+== Video rendering on GitHub or browser
 
-. First, you have to download to download the zip containing all the source files from the https://github.com/SublimeText/AsciiDoc[GitHub repo of the AsciiDoc plugin for Sublime Text].
-. Then, you have to extract all its content in the `<Sublime Text 3 install dir>/Data/Packages/AsciiDoc` folder
+We can use AsciiDoctor http://asciidoctor.org/docs/user-manual/#ifdef-directive[Conditional Directives] to *correctly render videos*, depending on if document is on *GitHub* or on *browser* (using _AsciiDoctor.js Live Preview_ on Chrome by example). +
+As a reminder, GitHub doesn't support (2016/06/12) the `video` macro.
 
-[WARNING]
-====
-Syntax highlighting works best with *Sunburst* or *Twilight* theme. For other themes, you may have to customize them.
-====
+[source,asciidoc]
+----
+\ifdef::env-github[]
+https://www.youtube.com/watch?v=4To7s3qln2s[vidéo sur YouTube]
+\endif::[]
+\ifdef::env-browser[]
+video::4To7s3qln2s[youtube, width=640, height=480]
+\endif::[]
+----
+
+Of course, you can either use `ifdef` or `ifndef` depending of the situation.
+
