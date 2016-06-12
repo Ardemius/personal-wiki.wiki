@@ -173,6 +173,7 @@ As a reminder, GitHub doesn't support (2016/06/12) the `video` macro.
 \ifdef::env-github[]
 https://www.youtube.com/watch?v=4To7s3qln2s[vidéo sur YouTube]
 \endif::[]
+
 \ifdef::env-browser[]
 video::4To7s3qln2s[youtube, width=640, height=480]
 \endif::[]
