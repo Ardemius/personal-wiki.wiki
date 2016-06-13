@@ -128,7 +128,7 @@ Here are some examples:
 [source,asciidoc]
 ----
 emoji:heart[2x] // the "[2x]" is a size modifier
-emoji:rage
+emoji:rage[]
 ----
 TIP: As explained in the http://asciidoctor.org/docs/user-manual/#size-rotate-and-flip[user manual], you can *change the icon size* with the syntax `\icon:heart[2x]`.
 
