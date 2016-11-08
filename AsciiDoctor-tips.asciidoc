@@ -168,6 +168,20 @@ For *line break in AsciiDoc lists*, set the following attribute in the document'
 ----
 You can then use `{lb}` in a list to leave a blank line in a list.
 
+== Open blocks to avoid having a style used for the preamble line
+To avoid having the *preamble* bigger than the following text, you can use http://www.methods.co.nz/asciidoc/userguide.html#X29[open blocks]:
+[source,asciidoc]
+----
+= My document title
+
+--
+This preamble will *not* be bigger than the following text.
+--
+
+== A first section
+Here is some text!
+----
+
 == Video rendering on GitHub or browser
 
 We can use AsciiDoctor http://asciidoctor.org/docs/user-manual/#ifdef-directive[Conditional Directives] to *correctly render videos*, depending on if document is on *GitHub* or on *browser* (using _AsciiDoctor.js Live Preview_ on Chrome by example). +
