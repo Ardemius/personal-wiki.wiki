@@ -198,6 +198,8 @@ That's [green]#green#! +
 
 This is also indirectly explained in the section http://asciidoctor.org/docs/user-manual/#custom-styling-with-attributes[22.5. Custom Styling With Attributes] of the Asciidoctor documentation.
 
+WARNING: Unfortunately, *this is not yet supported by GitHub Asciidoctor preview*, see https://github.com/asciidoctor/asciidoctor-pdf/issues/376.
+
 == Video rendering on GitHub or browser
 
 We can use AsciiDoctor http://asciidoctor.org/docs/user-manual/#ifdef-directive[Conditional Directives] to *correctly render videos*, depending on if document is on *GitHub* or on *browser* (using _AsciiDoctor.js Live Preview_ on Chrome by example). +
