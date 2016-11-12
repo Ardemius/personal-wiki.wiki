@@ -182,6 +182,22 @@ This preamble will *not* be bigger than the following text.
 Here is some text!
 ----
 
+== Text formatting: adding color
+
+As explained in the http://www.methods.co.nz/asciidoc/userguide.html#X51[Asciidoc documentation] (and not the Asciidoc**tor** one), *quoted text* (bold, italic, etc.) can be given attributes which can be a [green]#color#.
+
+Example:
+[source,asciidoc]
+----
+That's [green]#green#! +
+[green]##c##[blue]##o##[red]##l##[yellow]##o##[orange]##r##
+----
+will give: +
+That's [green]#green#! +
+[green]##c##[blue]##o##[red]##l##[yellow]##o##[orange]##r##
+
+This is also indirectly explained in the section http://asciidoctor.org/docs/user-manual/#custom-styling-with-attributes[22.5. Custom Styling With Attributes] of the Asciidoctor documentation.
+
 == Video rendering on GitHub or browser
 
 We can use AsciiDoctor http://asciidoctor.org/docs/user-manual/#ifdef-directive[Conditional Directives] to *correctly render videos*, depending on if document is on *GitHub* or on *browser* (using _AsciiDoctor.js Live Preview_ on Chrome by example). +
