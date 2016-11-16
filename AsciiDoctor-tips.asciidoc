@@ -182,6 +182,49 @@ This preamble will *not* be bigger than the following text.
 Here is some text!
 ----
 
+== Open blocks to handle list item continuation
+
+This use is described http://www.methods.co.nz/asciidoc/userguide.html#X15[here]. +
+By using open blocks, you can, after having add a nested list, continue typing at the same level as its parent. +
+Example:
+[source,asciidoc]
+----
+* List item one. +
+Some text.
+* List item two continued with an open block. +
+Some text *before* the block
++
+--
+This paragraph is part of the preceding list item.
+
+a. This list is nested and does not require explicit item continuation. +
+This paragraph is part of the preceding list item.
+b. List item b.
+
+This paragraph belongs to item two of the outer list.
+--
++
+Some text *after* the block
+----
+renders as:
+
+* List item one. +
+Some text.
+* List item two continued with an open block. +
+Some text *before* the block
++
+--
+This paragraph is part of the preceding list item.
+
+a. This list is nested and does not require explicit item continuation. +
+This paragraph is part of the preceding list item.
+b. List item b.
+
+This paragraph belongs to item two of the outer list.
+--
++
+Some text *after* the block
+
 == Text formatting: adding color
 
 As explained in the http://www.methods.co.nz/asciidoc/userguide.html#X51[Asciidoc documentation] (and not the Asciidoc**tor** one), *quoted text* (bold, italic, etc.) can be given attributes which can be a [green]#color#.
