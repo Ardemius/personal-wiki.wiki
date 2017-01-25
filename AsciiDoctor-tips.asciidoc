@@ -1,5 +1,6 @@
 = AsciiDoc(tor) Tips
 :toc: macro
+:stem:
 
 toc::[]
 
@@ -167,6 +168,24 @@ For *line break in AsciiDoc lists*, set the following attribute in the document'
 :lb: pass:[<br> +]
 ----
 You can then use `{lb}` in a list to leave a blank line in a list.
+
+== Line breaks in stem scientific formulas
+For *line break in stem scientific formulas*, use "\\" at the end of a line:
+[source,asciidoc]
+----
+[stem]
+++++
+f(x) = 42 * x \\
+g(x,y) = x / y
+++++
+----
+which gives:
+
+[stem]
+++++
+f(x) = 42 * x \\
+g(x,y) = x / y
+++++
 
 == Open blocks to avoid having a style used for the preamble line
 To avoid having the *preamble* bigger than the following text, you can use http://www.methods.co.nz/asciidoc/userguide.html#X29[open blocks]:
