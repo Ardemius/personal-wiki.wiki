@@ -133,7 +133,6 @@ emoji:rage[]
 TIP: As explained in the http://asciidoctor.org/docs/user-manual/#size-rotate-and-flip[user manual], you can *change the icon size* with the syntax `\icon:heart[2x]`.
 
 For a complete list of all emoji supported and their options, have a look at: https://github.com/asciidoctor/asciidoctor-chrome-extension/blob/master/app/js/vendor/asciidoctor-emoji-inline-macro.js +
-[line-through]#You will find a reference to http://www.tortue.me/ which gives you the whole list.# +
 You will somehow find a reference to http://www.webpagefx.com/tools/emoji-cheat-sheet/ which gives you the whole list.
 
 == "incompatible character encodings: UTF-8 and CP850" error
