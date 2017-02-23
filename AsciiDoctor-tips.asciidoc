@@ -236,6 +236,19 @@ This paragraph belongs to item two of the outer list.
 +
 Some text *after* the block
 
+== Spaces in image filename
+
+Having *spaces* in an image filename is *not* recommended. +
+That's the same thing for each `<target>` part of a *macro* (`image` being one):
+
+* `<name>:<target>[<attrlist>]` for *inline macros*
+* `<name>::<target>[<attrlist>]` for *block macros*
+
+But, if you really need to have one, you can still replace them by a `%20`. +
+Example: `image::DevOps%20AceTP.png[title="DevOps Workflow"]`
+
+This tip can be found in the *AsciiDoc User Guide*, http://www.methods.co.nz/asciidoc/userguide.html#_inline_macros[§21.1. Inline Macros]
+
 == Text formatting: adding color
 
 As explained in the http://www.methods.co.nz/asciidoc/userguide.html#X51[Asciidoc documentation] (and not the Asciidoc**tor** one), *quoted text* (bold, italic, etc.) can be given attributes which can be a [green]#color#.
