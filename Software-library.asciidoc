@@ -1,0 +1,7 @@
+= Software Library
+:toc: macro
+
+toc::[]
+
+https://framadate.org/[Framadate]: efficient poll tool for misc questions, or find a date for a meeting.
+
