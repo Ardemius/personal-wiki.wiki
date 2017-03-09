@@ -1,7 +1,7 @@
 * https://github.com/Ardemius/personal-wiki/wiki/AsciiDoctor-tips[AsciiDoctor tips]
 * https://github.com/Ardemius/personal-wiki/wiki/git-tips[Git tips]
 * https://github.com/Ardemius/personal-wiki/wiki/gradle-tips[Gradle tips]
-* link:software-libray[Software Library]
+* link:software-library[Software Library]
 * https://github.com/Ardemius/personal-wiki/wiki/SSH-configuration-for-GitHub[SSH configuration for GitHub on Windows using a config file]
 
 
