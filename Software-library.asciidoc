@@ -3,5 +3,6 @@
 
 toc::[]
 
-https://framadate.org/[Framadate]: efficient poll tool for misc questions, or find a date for a meeting.
+* https://framadate.org/[Framadate]: efficient poll tool for misc questions, or find a date for a meeting.
+* http://www.leetchi.com/en[leetchi]: to set money pots in seconds.
 
