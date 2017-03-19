@@ -3,8 +3,161 @@
 
 toc::[]
 
+== Bureautique
+
+* *7zip*
+* *Ant Renamer* : renommer les fichiers en masse
+* *Comparateur* de fichiers :
+* *DoPDF* : imprimante PDF
+* *Firefox* avec : 
+** *ColorZilla* 
+** *Firebug* 
+** *IE* Tab 2 
+** *Session* Manager 
+** *Tab* Mix Plus 
+** *Xmarks*
+* *Gadwin Printscreen* (bien plus puissant que l'outil Capture de Windows 7)
+* *KDiff*
+* *KeePass* : coffre-fort numérique pour mots de passe
+* *Launchy* : lanceur d’applications Windows
+* http://www.leetchi.com/en[leetchi]: to set money pots in seconds. 
+* *navigation* anonyme / tunnels : 
+** *Foxyproxy* pour Firefox 
+** *plugin* Tor (via Vidalia)
+* *P4merge*
+* *PDF-XChange Viewer* : visionneuse de PDFs
+* *Stickies* : post-it virtuels
+* *Super Finder XT* (recherche de fichiers ou chaîne de caractères plus puissant que l'outil par défaut de Windows)
+* *Tagul* : éditeur de tags / words clouds
+* *TaskSwitchXP* : pour Windows XP, alt-tab amélioré
+* *Thunderbird* 
+** *addon* dictionnaire français 
+** *addon* Display Quota 
+** *addon* Subject Manager
+** *addon* Trier manuellement les dossiers 
+** *Lightning* : calendar intégré à Thunderbird
+* *Winmerge*
+* *Xplorer²* : explorateur de fichier
+* Aspirateur de sites : HTTrack (pour sauvegarder facilement certains wiki, et aider à leur migration, cela peut aider...)
+* sTabLauncher* : barre d’outils configurable
+
+=== Création / retouche d’images, de diagrammes
+
+* Dia
+** icônes de Open Clip Art Library
+** image de Jean Cartier
+* Inkscape (très bon outil de dessin vectoriel)
+* Paint.Net 
+** boltbait plugin (pour le floutage des bords) 
+** dpy’s pack (pour l’écriture en cercle) 
+** krisvandermotten plugin (pour Object Align)
+* yEd (pas mal du tout)
+
+=== GED (Gestion Electronique de Documents)
+
+* *Alfresco* (Open Source)
+
+=== LDAP
+
+* client *JXplorer*
+* *OpenDS*
+* *OpenLDAP*
+
+=== Messagerie Instantanée
+
+* *client* Spark
+* *client* Pidgin
+** plus plugin purple-plugin-pack-2.7.0
+* *serveur* OpenFire
+
+=== Sondage
+
 * https://framadate.org/[Framadate]: efficient poll tool for misc questions, or find a date for a meeting.
-* http://www.leetchi.com/en[leetchi]: to set money pots in seconds.
+* https://fr.surveymonkey.com/[SurveyMonkey]: efficient poll tool, with great graph / stats features
+
+=== Wikis
+
+* *Confluence* d’Atlassian
+* *DokuWiki*
+* *PBWorks* : complètement gratuit, hébergé en ligne, très complet. Parfait pour un projet à monter en 5 min.
+* *Toujours* préférer le macro langage du wiki à un wysiwyg.
+* *wysiwyg* fckgLite : à bannir ! Bug de formatage sur les listes.
+
+== Développement
+
+* *Cygwin* (prendre le Download Site suivant : ftp://mir.zyrianes.net, ou un autre en France sur http://www.cygwin.com/mirrors.html)
+
+=== Editeurs de texte
+
+* *Eclipse* avec les plugins :
+** *Checkstyle* : qualité de code
+** *csvedit* : édition user-friendly des CSV dans Eclipse (fonctions de tri)
+** *Eclipse Color Theme* pour personnaliser l'affichage (bureau noir avec le thème Sunburst)
+** *JadClipse* et Jad : décompilateur. Attention ! Ne fonctionne pas encore avec Eclipse Kepler. Ca y est, la nouvelle version passe sur Kepler (net.sf.jadclipse_3.3.0.jar).
+** *JD Eclipse* (Realign Edition) : décompilateur. Côté intégration dans Eclipse, je préfère JadClipse, MAIS, en stand-alone, JD est très bien conçu.
+** *JUtils ToString Generator Plugin* (pour générer automatiquement les toString() )
+** *PMD* : qualité de code. Présent en natif depuis Eclipse 3.5 Galileo
+* *JEdit*
+* *Notepad++*
+* *PSPad*
+
+=== Outils de tests unitaires
+
+* *Easymock*
+* *JUnit* et tous les XXXUnit (XMLUnit, DBUnit, etc.)
+* *Mockito*
+* *Powermock* : permet de mocker facilement les membres private
+* *tempus-fugit* (extension JUnit) pour les tests multi-thread
+
+=== Outils de profiling de code
+
+* *JProfiler* : payant
+* *OptimizeIt* : payant
+* *VisualVM* : fourni de base avec le JDK depuis la version 6 update 7. Moins puissant que les outils cités ci-dessus, mais gratuit et disposant finalement de pas mal de plugins pour l’améliorer.
+** *plugin* VisualGC
+* *YourKit* : payant mais très bien fait et très à la mode
+
+=== Outils d'analyse des performances
+
+* *Gatling*
+* *JMeter*
+* *Selenium*
+
+=== Outils d'audit de code
+
+* *CAST* (très / trop lourd et payant)
+* *JDepend* pour les relations entre classes
+* *Sonar* pour les projets Java
+* *SQuirreL* : client SGBD
+
+=== Intégration Continue
+
+* *Hudson*
+** *Hudson Tray Tracker* : notifier (barre de tâches) pour être tenu au courant de l’état des builds
+* *Jenkins* : fork d’Hudson, soutenu par une très large communauté (l’ancienne d’Hudson…). Généralement, les plugins fonctionnant pour Hudson marchent également pour Jenkins.
+* *TeamCity* : très bonne intégration avec IntelliJ (tous deux des produits JetBrains), très bien fait, mais payant au-delà de 20 configurations de build.
+
+=== Moteur de recherche de code
+
+* *OpenGrok* : sur un projet de grande taille, contenant une multitude de sous-projets, une fois qu’on a goûté à ce type d’outil, impossible de s’en passer.
+
+=== Java Utility classes (see http://eclipsesource.com/blogs/2013/11/06/get-rid-of-your-stringutils/)
+
+* *Apache Commons*
+* *Guava*
+* *Spring Framework*
+
+== Gestion de projet
+
+=== Gestionnaires de projets (issue-tracking systems)
+
+* *JIRA* d’Atlassian : gratuit QUE pour les projets Open Source, MAIS très bon produit
+* *Redmine* (qui se lie avec Hudson / Jenkins et Sonar)
+
+=== Suivi de projet
+
+* *GanttProject* : simple mais ergonomique et suffisant au quotidien
+* *OpenWorkbench* : puissant... mais vieux, pénible d’utilisation et buggé (à vous rendre fou ! Quand il plante à la planification, tout le planning est corrompu ! Si vous n'avez pas de sauvegarde, vous pouvez toujours pleurer...). Franchement, évitez le ! Le projet n'est plus maintenu, et la dernière révision 1.1.6 date de 2006.
 
 == IoT
 
@@ -14,3 +167,41 @@ toc::[]
 ** https://www.thetileapp.com/[Tile]
 ** https://www.gablys.com/en/[Gablys]
 
+== Maintenance
+
+* Analyse de l’espace restant sur les disques durs : 
+** *TreeSize Free*
+** *WizTree* (analyse extrêmement rapide)
+* Information sur le CPU : *CPU-Z*
+* Information sur le GPU : *GPU-Z*
+* *Partition Wizard* (Home edition) : pour les gestion des partitions (compatible avec Windows 7 64 bits)
+* *Process Explorer* : indispensable gestionnaire de tâches
+* *Unlocker* pour trouver les processus utilisant un fichier donné
+* *Wireshark* : sniffeur réseau
+
+== Multimédia
+
+=== Visionneuse
+
+* *XnView*
+
+=== Lecteur de vidéos
+
+* *BSPlayer*
+* Editeur de TAGs : *MP3tag*
+* Extension Chrome : *Videostream* for Google Chromecast
+* Extracteur CD Audio : *CDex*
+* *MediaPlayer Classic*
+* *VLC*
+
+== Réseaux
+
+*Dropbox* : stockage in the Cloud
+*mRemote* : une alternative à Putty Connection Manager
+*Putty Connection Manager* : n’est plus maintenu.
+*SuperPutty* : gestionnaire de sessions PuTTY
+
+=== Client FTP
+
+* *FileZilla*
+* *Cyberduck*
