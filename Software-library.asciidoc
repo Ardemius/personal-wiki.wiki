@@ -19,8 +19,7 @@ toc::[]
 * *Gadwin Printscreen* (bien plus puissant que l'outil Capture de Windows 7)
 * *KDiff*
 * *KeePass* : coffre-fort numérique pour mots de passe
-* *Launchy* : lanceur d’applications Windows
-* http://www.leetchi.com/en[leetchi]: to set money pots in seconds. 
+* *Launchy* : lanceur d’applications Windows 
 * *navigation* anonyme / tunnels : 
 ** *Foxyproxy* pour Firefox 
 ** *plugin* Tor (via Vidalia)
@@ -40,6 +39,11 @@ toc::[]
 * *Xplorer²* : explorateur de fichier
 * Aspirateur de sites : HTTrack (pour sauvegarder facilement certains wiki, et aider à leur migration, cela peut aider...)
 * sTabLauncher* : barre d’outils configurable
+
+=== Cagnote / pot commun en ligne
+
+* http://www.leetchi.com/en[leetchi]: to set money pots in seconds.
+* https://www.lepotcommun.fr[Le pot commun]
 
 === Création / retouche d’images, de diagrammes
 
@@ -196,12 +200,13 @@ toc::[]
 
 == Réseaux
 
-*Dropbox* : stockage in the Cloud
-*mRemote* : une alternative à Putty Connection Manager
-*Putty Connection Manager* : n’est plus maintenu.
-*SuperPutty* : gestionnaire de sessions PuTTY
+* *Dropbox* : stockage in the Cloud
+* *mRemote* : une alternative à Putty Connection Manager
+* *Putty Connection Manager* : n’est plus maintenu.
+* *SuperPutty* : gestionnaire de sessions PuTTY
 
 === Client FTP
 
-* *FileZilla*
 * *Cyberduck*
+* *FileZilla*
+
