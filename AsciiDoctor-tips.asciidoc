@@ -267,6 +267,16 @@ This is also indirectly explained in the section http://asciidoctor.org/docs/use
 
 WARNING: Unfortunately, *this is not yet supported by GitHub Asciidoctor preview*, see https://github.com/asciidoctor/asciidoctor-pdf/issues/376.
 
+Another way to do it is to use the *Triple-plus passthrough block* and custom HTML, like this: 
+[source,asciidoc]
+----
++++<span style="font-weight: bold; color: #FF0000">Architecture</span>+++
+----
+Which gives: +
++++<span style="font-weight: bold; color: #FF0000">Architecture</span>+++
+
+Unfortunately, this one too *is not yet supported by GitHub Asciidoctor preview*.
+
 == Video rendering on GitHub or browser
 
 We can use AsciiDoctor http://asciidoctor.org/docs/user-manual/#ifdef-directive[Conditional Directives] to *correctly render videos*, depending on if document is on *GitHub* or on *browser* (using _AsciiDoctor.js Live Preview_ on Chrome by example). +
