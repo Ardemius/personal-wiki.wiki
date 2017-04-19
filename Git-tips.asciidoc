@@ -6,7 +6,7 @@ toc::[]
 == Adding a `config` variable directly in the `git` command line
 
 To *add a `config` variable directly in the `git` command line* you can use option `-c`:
-+
+
 [source,bash]
 ----
 git -c http.sslVerify=false clone https://domain.com/path/to/git
@@ -17,7 +17,7 @@ git -c http.sslVerify=false clone https://domain.com/path/to/git
 When using a login and password in the URL for, by example, a `git clone`, *be careful with special characters!* +
 Some of them, as the `@` are not supported and must be replaced by their equivalent in https://en.wikipedia.org/wiki/Percent-encoding[percent encoding]. +
 Example: `@` can be replaced by its equivalent `%40`, which gives: 
-+
+
 [source,bash]
 ----
 # Not good!
@@ -25,18 +25,19 @@ git clone https://user:p@ssword@github.com/user/repo.git
 # let's use %40 to replace the @
 git clone https://user:p%40ssword@github.com/user/repo.git
 ----
+
 The same applies for `http.proxy` and `https.proxy` of `git config`
 
 == Updating the `PATH` in Git Bash
 
-* To *effectively update the `PATH` in Git Bash*, you need to update it *twice* (strange, but is working workaround) +
+To *effectively update the `PATH` in Git Bash*, you need to update it *twice* (strange, but is working workaround) +
 By example, if updating the `PATH` this way:
-+
+
 [source,bash]
 ----
 export PATH=/c/tools/JRuby-1.7.19/bin:$PATH
 ----
-+
+
 Then, even if the `echo $PATH` is correct, the new value doesn't seem to be taken into account. +
 To force it, you have to update some other environment variables (is it the 2nd call to the `export` command that solves the issue? I don't know...)
 
@@ -55,10 +56,11 @@ Check http://stackoverflow.com/questions/1057564/pretty-git-branch-graphs[this S
 
 When performing *remote commands* (`clone`, `fetch`, etc.)  on a Git repo *using HTTPS*, you can use a credential helper to tell Git to remember the username / password of the remote system (like GitHub).
 For Windows, this can be done with the following command:
-+
+
 [source,bash]
 ----
 # to add the Windows credential helper in the Git global configuration
 git config --global credential.helper wincred
 ----
+
 Your credentials can then be managed through the Windows *Credential Manager* (accessible through the *Control Panel*).
