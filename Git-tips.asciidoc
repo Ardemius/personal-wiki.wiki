@@ -18,6 +18,13 @@ git -c http.sslVerify=false clone https://domain.com/path/to/git
 It is possible to add useful information to your Git prompt, through the edition of `%USERPROFILE%\.bashrc` (in Windows). +
 Everything is explained in the excellent doc from *Delicious Insights*, https://delicious-insights.com/fr/articles/prompt-git-qui-dechire/[Un prompt Git qui déchire].
 
+[NOTE]
+.Be Careful!
+====
+Even if generally the sames, paths targeted by Windows `%USERPROFILE%` environment variable and Unix `$HOME` var (defined in your Git Bash) *can be different*. This is especially true when working in enterprise. +
+Yet, your `.bashrc` file must be stored in the `$HOME` path defined in Git Bash, *NOT* in the Windows `%USERPROFILE%` folder. 
+====
+
 Here is the one I generally use: 
 
 [source,bash]
