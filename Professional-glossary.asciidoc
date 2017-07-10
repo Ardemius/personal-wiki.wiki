@@ -1,0 +1,2 @@
+[glossary]
+RACI:: Project management tool, means **R**esponsible **A**ccountable **C**onsulter **I**nformed. Check this https://www.webstrat.fr/blog/raci-definir-roles-responsabilites-acteurs-projet[link] for more details
