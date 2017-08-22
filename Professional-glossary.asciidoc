@@ -1,3 +1,4 @@
 [glossary]
-EDM:: Enterprise Data Model
+CDC:: *Change Data Capture*. In databases, change data capture (CDC) is a set of software design patterns used to determine (and track) the data that has changed so that action can be taken using the changed data.
+EDM:: *Enterprise Data Model*
 RACI:: Project management tool, means **R**esponsible **A**ccountable **C**onsulter **I**nformed. Check this https://www.webstrat.fr/blog/raci-definir-roles-responsabilites-acteurs-projet[link] for more details
