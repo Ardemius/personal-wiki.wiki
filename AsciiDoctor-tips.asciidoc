@@ -11,7 +11,8 @@ Have a look at the https://github.com/asciidoctor/asciidoctor.org[*source* of th
 == AsciiDoc support in Sublime Text 3
 
 . First, you have to download to download the zip containing all the source files from the https://github.com/SublimeText/AsciiDoc[GitHub repo of the AsciiDoc plugin for Sublime Text].
-. Then, you have to extract all its content in the `<Sublime Text 3 install dir>/Data/Packages/AsciiDoc` folder
+. Then, you have to extract all its content in the `%APPDATA%/Roaming/Sublime Text 3/Packages/AsciiDoc` folder +
+(The package folder can be retrieve through the menu `Preferences > Browse Packages…`)
 
 [WARNING]
 ====
