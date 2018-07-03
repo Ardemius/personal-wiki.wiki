@@ -132,6 +132,26 @@ Check following links for more info on this bug (after all, it should work with 
 
 You can also have a look at http://asciidoctor.org/news/2014/02/04/github-asciidoctor-0.1.4-upgrade-5-things-to-know/#5-table-of-contents
 
+== Disable caption and numbering for all kinds of elements
+
+* To turn off caption and numbering for some specific element, you need to set a `:XXX-caption!:` attribute in the document header:
++
+[source]
+----
+// To turn off figure caption labels and numbers
+:figure-caption!:
+// Same for examples
+:example-caption!:
+----
+
+* *BUT*, to disable caption and numbering for *ALL* elements in the whole document, you need to use the `caption` attribute, but *without exclamation mark*:
++
+[source]
+----
+// do NOT use an exclamation mark if you want to turn off all captions and numbering
+:caption:
+----
+
 == DZSlides backend (slides generation)
 
 * You need to give a name to images to have them autoresize: +
