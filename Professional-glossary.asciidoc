@@ -1,7 +1,8 @@
 [glossary]
 CDC:: *Change Data Capture*. In databases, change data capture (CDC) is a set of software design patterns used to determine (and track) the data that has changed so that action can be taken using the changed data.
 EDM:: *Enterprise Data Model*
-GOP:: *Gross Operating Profit*. Excédent Brut d'Exploitation, https://www.xotels.com/fr/glossaire/l-excedent-brut-d-exploitation-ebe-gop[EBE ou GOP].
+GOP:: *Gross Operating Profit*. Excédent Brut d'Exploitation, https://www.xotels.com/fr/glossaire/l-excedent-brut-d-exploitation-ebe-gop[EBE ou GOP]. +
+Can also simply be *Group of Portfolios*
 LTM:: *Local Trafic Manager*, a synonymous of *load balancer*
 RACI:: Project management tool, means **R**esponsible **A**ccountable **C**onsulter **I**nformed. +
 Check this https://www.webstrat.fr/blog/raci-definir-roles-responsabilites-acteurs-projet[link] for more details
