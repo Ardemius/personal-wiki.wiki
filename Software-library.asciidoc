@@ -82,7 +82,7 @@ toc::[]
 
 === Quizz
 
-* Kahoot![kahoot.it]: create online quizz. Quizz is created on kahoot.com, then accessible through a code at kahoot.it
+* Kahoot![https://kahoot.it/]: create online quizz. Quizz is created on kahoot.com, then accessible through a code at kahoot.it
 
 === Wikis
 
