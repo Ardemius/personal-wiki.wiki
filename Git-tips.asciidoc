@@ -96,6 +96,19 @@ git config --global alias.lg2 "log --graph --abbrev-commit --decorate --format=f
 +
 Check http://stackoverflow.com/questions/1057564/pretty-git-branch-graphs[this Stackoverflow post] for more details.
 
+[TIP]
+====
+To enable more powerful aliases, that *accept parameters*, you can use the following declaration (paste it in your `.gitconfig`, in `alias` section):
+
+----
+lgp = "!f() { \
+                git log --graph --abbrev-commit --decorate --format=format:'%C(bold blue)%h%C(reset) - %C(bold green)(%ar)%C(reset) %C(white)%s%C(reset) %C(dim white)- %an%C(reset)%C(bold yellow)%d%C(reset)' $@; \
+                }; f"
+----
+
+This example allows you to limit your beautiful custom `git log` command to a single branch: `git lgp my_branch`
+====
+
 == Using a credential helper
 
 When performing *remote commands* (`clone`, `fetch`, etc.)  on a Git repo *using HTTPS*, you can use a credential helper to tell Git to remember the username / password of the remote system (like GitHub).
