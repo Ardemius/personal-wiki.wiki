@@ -289,6 +289,18 @@ This paragraph belongs to item two of the outer list.
 +
 Some text *after* the block
 
+== Render URL in block quote
+
+To allow the rendering of an URL in a quote block declaration, you need to surround the URL with single quotes, as shown below:
+
+[source,asciidoc]
+----
+[quote,Michael Feathers,'author of http://www.amazon.com/Working-Effectively-Legacy-Michael-Feathers/dp/0131177052[Working Effectively with Legacy Code]']
+____
+Clean code was written by someone who cares.
+____
+----
+
 == Spaces in image filename
 
 Having *spaces* in an image filename is *not* recommended. +
