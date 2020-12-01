@@ -1,5 +1,9 @@
 [glossary]
 CDC:: *Change Data Capture*. In databases, change data capture (CDC) is a set of software design patterns used to determine (and track) the data that has changed so that action can be taken using the changed data.
+Collation:: A collation is a set of rules for comparing characters in a character set. It has also ruled for sorting of characters, and proper order of two characters varies from language to language. +
+A Collation compared two strings like, if a word is greater than another one, and sort accordingly. +
+If you are using "latin1" Character set, you can use "latin1_swedish_ci" Collation. +
+You have to choose right collation because wrong collation may affect your database performance.
 EDM:: *Enterprise Data Model*
 GOP:: *Group of Portfolios*
 LTM:: *Local Trafic Manager*, a synonymous of *load balancer*
