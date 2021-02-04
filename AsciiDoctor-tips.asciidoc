@@ -219,7 +219,7 @@ For *line break in AsciiDoc lists*, set the following attribute in the document'
 ----
 :lb: pass:[<br> +]
 ----
-You can then use `{lb}` in a list to leave a blank line in a list.
+You can then use pass:[{lb}] in a list to leave a blank line in a list.
 
 == Line breaks in stem scientific formulas
 For *line break in stem scientific formulas*, use "\\" at the end of a line:
