@@ -289,7 +289,7 @@ This paragraph belongs to item two of the outer list.
 +
 Some text *after* the block
 
-== Render URL in block quote
+== Render URL in block quote declaration
 
 To allow the rendering of an URL in a quote block declaration, you need to surround the URL with single quotes, as shown below:
 
