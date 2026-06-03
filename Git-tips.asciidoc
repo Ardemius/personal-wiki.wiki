@@ -16,7 +16,8 @@ git -c http.sslVerify=false clone https://domain.com/path/to/git
 == Customizing the Git prompt
 
 It is possible to add useful information to your Git prompt, through the edition of `%USERPROFILE%\.bashrc` (in Windows). +
-Everything is explained in the excellent doc from *Delicious Insights*, https://delicious-insights.com/fr/articles/prompt-git-qui-dechire/[Un prompt Git qui déchire].
+Everything is explained in the excellent doc from *Delicious Insights*, https://delicious-insights.com/fr/articles/prompt-git-qui-dechire/[Un prompt Git qui déchire]. +
+(You can also have a look at this other good article, https://www.warp.dev/terminus/show-git-branch-prompt, at the "Git Prompt Script" section)
 
 [NOTE]
 .Be Careful!
