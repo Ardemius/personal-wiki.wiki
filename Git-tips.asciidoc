@@ -48,6 +48,7 @@ export GIT_PS1_SHOWUPSTREAM=verbose
 
 # GIT_PS1_DESCRIBE_STYLE peut prendre diverses valeurs pour représenter un detached HEAD ; par défaut (default), on a l'abbreviated SHA mais on a d'autres options, la plus utile étant probablement branch.
 export GIT_PS1_DESCRIBE_STYLE=branch
+# ATTENTION ! Commande coûteuse (traverse l'historique de tags) qui ne modifie que l'affichage du prompt lorsque l'on est dans un état detached HEAD, A EVITER la plupart du temps
 ----
 
 Here is an example of rendering:
